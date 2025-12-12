@@ -14,7 +14,7 @@ The post covers:
 - How to create a clutter-free, efficient work environment
 
 Read the full blog post here:  
-https://www.cozylifegadget.com/2025/12/top-10-must-have-desk-accessories-for-a-productive-stylish-workspace.html
+https://www.cozylifegadget.com/2025/11/top-10-desk-accessories.html
 
 Author: Niel R  
 Website: CozyLifeGadgets
